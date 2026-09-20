@@ -3,7 +3,7 @@ package Pratice;
 import java.util.Arrays;
 import java.util.HashSet;
 
-public class Anargam {
+public class  Anargam {
     public static void main(String[] args) {
 
     }
